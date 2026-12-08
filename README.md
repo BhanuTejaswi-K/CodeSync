@@ -2,11 +2,11 @@
 
 ## 🟢 LeetCode Stats
 
-![Total Solved](https://img.shields.io/badge/Total_Solved-313-blue)
+![Total Solved](https://img.shields.io/badge/Total_Solved-314-blue)
 
 ![Easy](https://img.shields.io/badge/Easy-189-brightgreen)
 
-![Medium](https://img.shields.io/badge/Medium-106-yellow)
+![Medium](https://img.shields.io/badge/Medium-107-yellow)
 
 ![Hard](https://img.shields.io/badge/Hard-18-red)
 
@@ -20,7 +20,7 @@ Bhanu_Tejaswi
 
 ## 🔥 Latest Solved Problem
 
-Merge k Sorted Lists
+Max Consecutive Ones
 
 ---
 
